@@ -1,4 +1,57 @@
-lalalalalala
-if true then yes
-code
-lalala
+Assighnment 1
+User Inputs "hello world"
+System outputs "HELLO WORLD"
+
+----------
+Assignment 2
+User selects type of equation
+  User Inputs Variable
+  User specifies type action that needs to be taken
+  User inputs other variable
+User chooses to solve equation
+  If solve equation selected = end loop
+----------
+Assignment 3
+User inputs number
+User inputs equation syle
+  Add inputs
+  inputs 13
+another number y/n
+  if yes = collect another number
+  if no = solve equation
+    inputs 45
+another number y/n  
+  if yes = collect another number
+  if no = solve equation
+    inputs 76
+another number y/n
+  if yes = collect another number
+  if no = solve equation
+    Answer 134
+----------
+Assignment 4
+Program chooses random Max number between 1-100
+  Max Number: 74
+  Output: 35
+    New number y/n? Y
+  Max number: 31
+  Output: 31
+     New number y/n? N
+----------
+Assignment 5
+Collect 10 values from user
+  If odd = left
+  If even = right
+    Collected 13 = odd= left
+    Collected 15 = odd = left
+    Collected 36 = even = right
+    Collected 84 = even = right
+    Collected 1 = odd  = odd
+    Collected 52 = even = right
+    Collected 99 = odd = left
+    Collected 48 = even = right
+    Collected 74 = even = right
+    Collected 27 = odd = left
+  Total odd collected = 5
+  Total even collected = 5
+----------
